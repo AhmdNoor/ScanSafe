@@ -1,0 +1,103 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Environment variables and API credentials
+.env
+.env.*
+*.env
+
+# Firebase client configurations and options
+lib/firebase_options.dart
+lib/firebase_options_*.dart
+**/google-services.json
+**/GoogleService-Info.plist
+firebase.json
+
+# Private prompts and AI service implementation
+lib/service/helper.dart
+lib/service/hepler.dart
+lib/service/hepler..dart
+lib/service/helpers.dart
+
+# Android signing credentials and local configuration
+android/key.properties
+android/Key.properties
+**/key.properties
+**/Key.properties
+android/local.properties
+**/local.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Release binaries and package archives
+*.apk
+*.aab
+*.ipa
+
+# Service account and admin credentials
+*service-account*.json
+*service_account*.json
+*firebase-adminsdk*.json
+
+# Backend and database infrastructure (private backend)
+functions/
+server/
+backend/
+firestore.rules
+firestore.indexes.json
+storage.rules
+database.rules.json
+
+# AdMob and advertising configurations
+lib/test/banner_ads.dart
+lib/test/ads_open.dart
+android/app/src/main/AndroidManifest.xml
+
+
