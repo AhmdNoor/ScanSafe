@@ -6,7 +6,7 @@ import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:scan_app/screens/splash.dart';
 import 'firebase_options.dart';
-import 'test/ads_open.dart';
+// import 'test/ads_open.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -18,7 +18,7 @@ Future<void> main() async {
   }
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
   await MobileAds.instance.initialize();
-  AppOpenAdManager().initialize();
+  // AppOpenAdManager().initialize();
   runApp(const MyApp());
 }
 

@@ -8,7 +8,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:scan_app/service/Drawer.dart';
-import 'package:scan_app/test/banner_ads.dart';
+// import 'package:scan_app/test/banner_ads.dart';
 import '../color/text_style.dart';
 import '../service/Ingredients.dart';
 import '../test/extra.dart';
@@ -398,7 +398,7 @@ class _HomeScreenState extends State<HomeScreen>
                       const Center(
                         child: Padding(
                           padding: EdgeInsets.only(top: 12),
-                          child: MyBannerAdWidget(),
+                          // child: MyBannerAdWidget(),
                         ),
                       ),
                   ],
