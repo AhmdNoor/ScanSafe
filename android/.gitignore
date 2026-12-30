@@ -12,3 +12,9 @@ GeneratedPluginRegistrant.java
 key.properties
 **/*.keystore
 **/*.jks
+
+# Gradle reports, module outputs and Kotlin caches
+/build/
+/app/build/
+/.kotlin/
+/deps.txt

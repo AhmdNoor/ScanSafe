@@ -101,3 +101,24 @@ lib/test/ads_open.dart
 android/app/src/main/AndroidManifest.xml
 
 
+# Local Flutter tooling and Visual Studio state
+/coverage/
+/.widget_preview/
+/.vs/
+
+# Local Firebase project aliases, cache and credential downloads
+/.firebaserc
+/.firebase/
+**/google-services-*.json
+**/google-services (*).json
+**/GoogleService-Info-*.plist
+**/GoogleService-Info (*).plist
+*serviceAccount*.json
+**/application_default_credentials.json
+
+# Local backups of private configuration
+**/google-services.json.*
+**/GoogleService-Info.plist.*
+lib/firebase_options.dart.*
+**/key.properties.*
+**/local.properties.*
