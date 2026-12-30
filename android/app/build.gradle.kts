@@ -25,7 +25,7 @@ if (keystorePropertiesFile.exists()) {
 }
 
 // Pull Flutter/Gradle config dynamically
-val flutterMinSdk = pInt("flutter.minSdkVersion", 23)   // Your choice
+val flutterMinSdk = pInt("flutter.minSdkVersion", 24)   // Your choice
 val flutterTargetSdk = pInt("flutter.targetSdkVersion", 36)
 val flutterVersionCode = pInt("flutter.versionCode", 9)
 val flutterVersionName = pStr("flutter.versionName", "1.0.9")
@@ -33,15 +33,11 @@ val flutterVersionName = pStr("flutter.versionName", "1.0.9")
 android {
     namespace = "com.example.scan_app"
     compileSdk = flutterTargetSdk
-    ndkVersion = "27.0.12077973"
+    ndkVersion = "28.2.13676358"
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
-    }
-
-    kotlinOptions {
-        jvmTarget = JavaVersion.VERSION_11.toString()
     }
 
     defaultConfig {
@@ -75,6 +71,12 @@ android {
     }
 }
 
+kotlin {
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_11)
+    }
+}
+
 flutter {
     source = "../.."
 }
@@ -82,8 +84,8 @@ flutter {
 dependencies {
     implementation("androidx.multidex:multidex:2.0.1")
     implementation("com.google.android.material:material:1.11.0")
-    // Optional: Firebase BOM for consistency
+
     implementation(platform("com.google.firebase:firebase-bom:33.1.0"))
     implementation("com.google.firebase:firebase-auth")
-    implementation("com.google.android.gms:play-services-auth")
+    implementation("com.google.android.gms:play-services-auth:21.4.0")
 }
